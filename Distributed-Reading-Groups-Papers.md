@@ -8,7 +8,7 @@ Welcome to the DSR wiki!
 | [Raft](https://raft.github.io/raft.pdf) |  TBD         | Pavan                 | 
 | [Spanner DB](https://dl.acm.org/doi/pdf/10.1145/2491245) | TBD | Tapan |
 | [AI Transformer](https://arxiv.org/pdf/1706.03762.pdf )  | TBD | TBD |
-| [Learned Index Data Structure](https://www.cl.cam.ac.uk/%7Eey204/teaching/ACS/R244_2018_2019/papers/Kraska_SIGMOD_2018.pdf)| Jun 8 2023 | Lakshmi | 
+| [Learned Index Data Structure](https://www.cl.cam.ac.uk/%7Eey204/teaching/ACS/R244_2018_2019/papers/Kraska_SIGMOD_2018.pdf)| Jun 8 2023 | Lakshmi |  [the promise](https://ankushsw.medium.com/the-promise-of-learned-data-structures-32bc1101349f), https://www.youtube.com/watch?v=NaqJO7rrXy0 |
 | [Grafting Sockets - eBpf](https://dl.acm.org/doi/epdf/10.1145/3230718.3230723) | TBD | TBD | 
 | [Cuckoo++ hash tables](https://arxiv.org/pdf/1712.09624.pdf) | TBD | TBD |
 | [ViewStamped Replication](https://pmg.csail.mit.edu/papers/vr-revisited.pdf) | TBD | TBD | 
