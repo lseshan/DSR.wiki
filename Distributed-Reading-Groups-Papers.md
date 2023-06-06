@@ -12,6 +12,7 @@ Welcome to the DSR wiki!
 | [Grafting Sockets - eBpf](https://dl.acm.org/doi/epdf/10.1145/3230718.3230723) | TBD | TBD | 
 | [Cuckoo++ hash tables](https://arxiv.org/pdf/1712.09624.pdf) | TBD | TBD |
 | [ViewStamped Replication](https://pmg.csail.mit.edu/papers/vr-revisited.pdf) | TBD | TBD | 
+| [Tail At Scale](https://www.barroso.org/publications/TheTailAtScale.pdf) | TBD | TBD |
 
 
 
