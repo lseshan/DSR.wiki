@@ -16,6 +16,7 @@ Welcome to the DSR wiki!
 | [tensorFlow](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) | TBD | TBD |
 | [zookeeper](https://www.usenix.org/legacy/event/atc10/tech/full_papers/Hunt.pdf) | TBD | TBD |
 | [Empowering Azure storage with RDMA](https://www.usenix.org/system/files/nsdi23-bai.pdf) | TBD | TBD | [Presentation](https://www.youtube.com/watch?v=kDJHA7TNtDk)
+| [kafka](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf) | TBD | TBD |
 
 
 
