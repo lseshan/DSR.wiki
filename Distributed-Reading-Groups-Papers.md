@@ -17,8 +17,9 @@ Welcome to the DSR wiki!
 | [zookeeper](https://www.usenix.org/legacy/event/atc10/tech/full_papers/Hunt.pdf) | TBD | TBD |
 | [Empowering Azure storage with RDMA](https://www.usenix.org/system/files/nsdi23-bai.pdf) | TBD | TBD | [Presentation](https://www.youtube.com/watch?v=kDJHA7TNtDk)
 | [kafka](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf) | TBD | TBD |
-| [Aquila](https://www.usenix.org/system/files/nsdi22-paper-gibson.pdf) | TBD | Chakra |
+| [Aquila](https://www.usenix.org/system/files/nsdi22-paper-gibson.pdf) | Jul 6 | Chakra |
 | [Zanzibar - Google Auth system](https://www.usenix.org/system/files/atc19-pang.pdf) | TBD | TBD |
+| [Gorilla - Facebook TSDB](https://www.vldb.org/pvldb/vol8/p1816-teller.pdf) | July 20 | Lakshmi |
  
 
 
